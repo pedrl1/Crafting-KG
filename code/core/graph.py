@@ -1,6 +1,7 @@
 from collections import defaultdict
 from .entity import Entity
 from .relation import Relation
+from exceptions import EntityNotFound
 
 class KnowledgeGraph:
     #construtor feio da murrinha de python, o de java eh mais bonito
@@ -17,7 +18,7 @@ class KnowledgeGraph:
 
     def get_entity(self, name):
         if name not in self.entities:
-            return None #eh bom colocar uma exception aqui né
+            raise EntityNotFound
         return self.entities[name]
 
     #automatizar quando for fazer a base enorme da murrinha
