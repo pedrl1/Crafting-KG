@@ -8,7 +8,7 @@ class Entity:
     category:str
     properties: dict[str, Any] = field(default_factory=dict)
 
-    def __has__ (self) -> int:
+    def __hash__ (self) -> int:
         return hash(self.name)
 
     #python as vezes buga quando vai igualar dois objetos iguais então esse método vai permitir a comparação :3
