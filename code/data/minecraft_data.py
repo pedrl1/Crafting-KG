@@ -114,3 +114,8 @@ def load(graph):
     
     graph.add_relation(Relation("gunpowder", "crafts_into", "tnt", {"qtd": 5}))
     graph.add_relation(Relation("sand", "crafts_into", "tnt", {"qtd": 4}))
+
+ 
+    graph.add_relation(Relation("diamond_pickaxe", "requires_tool", "iron_pickaxe"))
+    graph.add_relation(Relation("iron_pickaxe", "requires_tool", "stone_pickaxe"))
+    graph.add_relation(Relation("stone_pickaxe", "requires_tool", "wooden_pickaxe"))
